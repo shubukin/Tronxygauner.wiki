@@ -34,9 +34,10 @@ Download:
 4. nun wird das image geschrieben und auch die geschriebenen daten überprüft. "Flash Complete!" sollte ein erstes kleines erfolgserlebnis beschehren, denn nun ist das image schon auf der sd karte und es geht zum nächten Schritt 
 
 ## Erster boot des raspberry
-### Zusammenbau
+### Zusammenbau und 1. Systemstart
 1. zuerst wird die aus dem abschnitt Flashen des Image in den raspberry gestecken
 2. wird das LAN-Kabel in den raspberry und auf der anderen seite in ein Switch/Router gesteckt
 3. nun wird das netzteil in die steckdose und in den raspberry gesteckt, es sollten nun eine grüne LED (Power) leuchten und eine weitere sollte anfangen zu blinken
-
+### Auffinden des Raspberry und Erstkontakt
+1. Am Rechner zenmap öffnen 
 
