@@ -2,20 +2,27 @@
 Hier entsteht eine Liste von empfehlenswerter Software für verschiedene Plattformen
 
 ***
-
 ## Windows
 ### SD Memory Card Formatter
 Sehr nützliches Tool zum formatieren und retten von sd karten und auch usb Sticks.
 
 [Download SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/)
+
 ### balenaEtcher
 Eines der besten image-writer Programme auf dem Markt.
 
 [Download Etcher for Windows](https://github.com/balena-io/etcher/releases/download/v1.7.7/balenaEtcher-setup-1.7.7.exe)
 
 [Download Etcher for Windows (Portable)](https://github.com/balena-io/etcher/releases/download/v1.7.7/balenaEtcher-Portable-1.7.7.exe)
-***
 
+### Notepad++
+super editor mit tabs und erverhunzt die formatierung nicht!
+
+[Download Notepad++ x64](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.3.3/npp.8.3.3.Installer.x64.exe)
+
+[Download Notepad++ x86](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.3.3/npp.8.3.3.Installer.exe)
+
+***
 ## OSX
 ### SD Memory Card Formatter
 Sehr nützliches Tool zum formatieren und retten von sd-Karten und auch usb-Sticks.
@@ -25,8 +32,8 @@ Sehr nützliches Tool zum formatieren und retten von sd-Karten und auch usb-Stic
 Eines der besten image-writer Programme auf dem Markt.
 
 [Download Etcher for OSX](https://github.com/balena-io/etcher/releases/download/v1.7.7/balenaEtcher-1.7.7.dmg)
-***
 
+***
 ## Linux
 ### balenaEtcher
 Eines der besten image-writer Programme auf dem Markt.
