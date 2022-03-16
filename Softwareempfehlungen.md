@@ -33,6 +33,22 @@ sehr mächtiger ftp und scp client
 
 [Download WinSCP](https://winscp.net/download/WinSCP-5.19.6-Setup.exe)
 
+### Cyberduck
+mächtiger ftp scp client
+
+[Download Cyberduck for Windows](https://update.cyberduck.io/windows/Cyberduck-Installer-8.2.3.36880.exe)
+
+### VSCodium
+Die freie open source alternative von VS code ohne telemetrie/tracking
+
+[Download VSCodium for Windows x86](https://github.com/VSCodium/vscodium/releases/download/1.65.2/VSCodium-ia32-1.65.2.msi)
+
+[Download VSCodium fpr Windows x64](https://github.com/VSCodium/vscodium/releases/download/1.65.2/VSCodium-x64-1.65.2.msi)
+
+### Visual Studio Code
+Orginal von Microsoft inkl. telemetrie/tracking
+[Projektseite von Visual Studio Code inkl. Download](https://code.visualstudio.com/)
+
 ***
 ## OSX
 ### SD Memory Card Formatter
@@ -43,6 +59,20 @@ Sehr nützliches Tool zum formatieren und retten von sd-Karten und auch usb-Stic
 Eines der besten image-writer Programme auf dem Markt.
 
 [Download Etcher for OSX](https://github.com/balena-io/etcher/releases/download/v1.7.7/balenaEtcher-1.7.7.dmg)
+
+### Cyberduck
+mächtiger ftp scp client
+[Download Cyberduck for macOS](https://update.cyberduck.io/Cyberduck-8.2.3.36880.zip)
+
+### VSCodium
+Die freie open source alternative von VS code ohne telemetrie/tracking
+
+[Download VSCodium for OSX](https://github.com/VSCodium/vscodium/releases/download/1.65.2/VSCodium-darwin-x64-1.65.2.zip)
+
+### Visual Studio Code
+Orginal von Microsoft inkl. telemetrie/tracking
+
+[Projektseite von Visual Studio Code inkl. Download](https://code.visualstudio.com/)
 
 ***
 ## Linux
