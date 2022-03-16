@@ -68,7 +68,7 @@ abgeändert. Dann die datei speichern und die SD-Karte auswerfen.
 3. nun wird das netzteil in die steckdose und in den raspberry gesteckt, es sollten nun eine grüne LED (Power) leuchten und eine weitere sollte anfangen zu blinken
 ### Auffinden des Raspberry und Erstkontakt
 #### Windows
-auf den windows button klicken 
+auf den windows button klicken ![Windows Stratbutton](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/anleitung%20windowsbutton.png) hier `cmd` eintippen und mit Eingabetaste bestätigen. nun öffnet sich ein terminal-Fenster
 #### Linux
 in einem Terminal ifconfig oder ip a eingeben und nach der ip der netzwerkschnitstelle (eth0) schauen
 1. Am Rechner zenmap öffnen 
