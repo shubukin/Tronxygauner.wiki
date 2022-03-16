@@ -19,10 +19,12 @@ Notwendig:
 * browser deiner Wahl
 * balena etcher
 * sd formatter
+* notepad++ oder anderer Editor
 
 Vorteilhaft:
 * putty
 * winscp /Cyberduck
+
 
 Download:
 * MainsaiOS [Download MainsailOS](https://github.com/mainsail-crew/MainsailOS/releases)
@@ -33,11 +35,40 @@ Download:
 3. balenaEtcher öffnen dann "Flash from file" auswählen zur herruntergeladenen mainsailos.zip navigieren und diese auswählen. Bei "Select target" die frisch formatierte sd auswählen und dann auf "Flash!" klicken. 
 4. nun wird das image geschrieben und auch die geschriebenen daten überprüft. "Flash Complete!" sollte ein erstes kleines erfolgserlebnis beschehren, denn nun ist das image schon auf der sd karte und es geht zum nächten Schritt 
 
+## Optinal: WLAN
+Die frisch bechriebene SD-Karte sollte nun eine Partition Names `boot` haben in dieser liegt eine datei `mainsailos-wpa-supplicant.txt` hier wird 
+
+`## WPA/WPA2 secured`
+
+`#network={`
+
+`#  ssid="put SSID here"`
+
+`#  psk="put password here"`
+
+`#}`
+ in 
+
+`## WPA/WPA2 secured`
+
+`network={`
+
+`  ssid="hier den WLAN Namen eintragen"`
+
+`  psk="hier das Passwort"`
+
+`}`
+
+abgeändert. Dann die datei speichern und die SD-Karte auswerfen.
+
 ## Erster boot des raspberry
-### Zusammenbau und 1. Systemstart
+### Zusammenbau und erster Systemstart
 1. zuerst wird die aus dem abschnitt Flashen des Image in den raspberry gestecken
 2. wird das LAN-Kabel in den raspberry und auf der anderen seite in ein Switch/Router gesteckt
 3. nun wird das netzteil in die steckdose und in den raspberry gesteckt, es sollten nun eine grüne LED (Power) leuchten und eine weitere sollte anfangen zu blinken
 ### Auffinden des Raspberry und Erstkontakt
+#### Windows
+#### Linux
+in einem Terminal ifconfig oder ip a eingeben und nach der ip der netzwerkschnitstelle (eth0) schauen
 1. Am Rechner zenmap öffnen 
 
