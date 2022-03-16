@@ -25,6 +25,7 @@ Sehr nützliches Tool zum formatieren und retten von sd-Karten und auch usb-Stic
 Eines der besten image-writer Programme auf dem Markt.
 
 [Download Etcher for OSX](https://github.com/balena-io/etcher/releases/download/v1.7.7/balenaEtcher-1.7.7.dmg)
+***
 
 ## Linux
 ### balenaEtcher
