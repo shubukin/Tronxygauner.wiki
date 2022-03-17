@@ -35,29 +35,23 @@ Download:
 3. balenaEtcher öffnen dann "Flash from file" auswählen zur herruntergeladenen mainsailos.zip navigieren und diese auswählen. Bei "Select target" die frisch formatierte sd auswählen und dann auf "Flash!" klicken. 
 4. nun wird das image geschrieben und auch die geschriebenen daten überprüft. "Flash Complete!" sollte ein erstes kleines erfolgserlebnis beschehren, denn nun ist das image schon auf der sd karte und es geht zum nächten Schritt 
 
-## Optinal: WLAN
+## Optional: WLAN
 Die frisch bechriebene SD-Karte sollte nun eine Partition Names `boot` haben in dieser liegt eine datei `mainsailos-wpa-supplicant.txt` hier wird 
-
-`## WPA/WPA2 secured`
-
-`#network={`
-
-`#  ssid="put SSID here"`
-
-`#  psk="put password here"`
-
-`#}`
+```
+## WPA/WPA2 secured
+#network={
+#  ssid="put SSID here"
+#  psk="put password here"
+#}
+```
  in 
-
-`## WPA/WPA2 secured`
-
-`network={`
-
-`  ssid="hier den WLAN Namen eintragen"`
-
-`  psk="hier das Passwort"`
-
-`}`
+```
+## WPA/WPA2 secured
+network={`
+  ssid="hier den WLAN Namen eintragen"`
+  psk="hier das Passwort"`
+}
+```
 
 abgeändert. Dann die datei speichern und die SD-Karte auswerfen.
 
