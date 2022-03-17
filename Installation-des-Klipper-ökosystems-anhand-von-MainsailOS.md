@@ -68,7 +68,35 @@ abgeändert. Dann die datei speichern und die SD-Karte auswerfen.
 3. nun wird das netzteil in die steckdose und in den raspberry gesteckt, es sollten nun eine grüne LED (Power) leuchten und eine weitere sollte anfangen zu blinken
 ### Auffinden des Raspberry und Erstkontakt
 #### Windows
-auf den windows button klicken ![Windows Stratbutton](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/anleitung%20windowsbutton.png) hier `cmd` eintippen und mit Eingabetaste bestätigen. nun öffnet sich ein terminal-Fenster
+In das Sucheingabefeld neben dem Windows-Button klicken ![Windows Stratbutton](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/anleitung%20windowsbutton.png) hier `cmd` eintippen und mit Eingabetaste bestätigen. 
+
+Nun öffnet sich ein Terminal-Fenster:
+![Windows Terminal leer](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/windows_terminal_leer.png)
+
+In dieses Terminal wird nun `ipconfig` eingegeben und mit der Eingabetaste bestätigt. 
+
+Die ausgabe sollte in etwa so aussehen:
+![Windows Terminal ipconfig](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/windows_terminal_ipconfig.png)
+
+Hier ist nun die ausgabe der IP-Adresse interessant wie auch die Subnetzmaske.
+Die IP-Adresse gibt die adresse des eigenen rechners an und in verbindung mit der netzwerkmaske wird das komplette netzwerkdefiniert also wie groß der ip-bereich ist die Netzwerkadresse wie auch den Broadcast.
+
+IP-Adresse:
+
+![ipconfig IP-Adresse](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/windows_terminal_ipconfig_ipdresse.png)
+
+Subnetmaske:
+
+![ipconfig Subnetzmaske](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/windows_terminal_ipconfig_subnetzmaske.png) 
+
+Diese gewonnenen informationen werden jetzt einfach in den Heise Netzwerkrechner eingtragen und schon sind Netadresse CIDR-Suffix bekannt
+
+[Externer Link zum Heise Netzwerkrechner](https://www.heise.de/netze/tools/netzwerkrechner/)
+
+Die Ausgabe vom Netzwerkrechner:
+
+![Netzwerkrechner](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/heise%20Netzwerkrechner.png)
+
 #### Linux
 in einem Terminal ifconfig oder ip a eingeben und nach der ip der netzwerkschnitstelle (eth0) schauen
 1. Am Rechner zenmap öffnen 
