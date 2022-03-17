@@ -103,6 +103,13 @@ Das ergebnis sollte so ähnlich aussehen:
 
 ![nmap Ausgabe](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/nmap_ausgabe_markiert.png)
 
+Wenn schon RaspberryPi im Netzwerk schon vorhanden sind, am besten einmal scannen bevor man den Mainsail/klipper RaspberryPi mit strom versorgt und dann nochmal mitgestarteten so erkennt man welcher hinzugekommen ist.
+
+Nun ist die Ip-Adresse wie auch der name (falls vorhanden). in dem Beispiel ist 172.16.79.107 die IP-Adresse und superracer.felge.lan der name des RaspberryPi.
+
+Jetzt einen browser offnen und in der Addresszeile `http://172,16.79.107` eingeben und mit der Eingabetaste bestätigen (Alternativ geht auch `http://superracer.felge.lan`)
+
+
 
 
 
