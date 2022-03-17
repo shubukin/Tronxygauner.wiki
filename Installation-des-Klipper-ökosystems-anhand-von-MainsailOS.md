@@ -36,7 +36,7 @@ Download:
 4. nun wird das image geschrieben und auch die geschriebenen daten überprüft. "Flash Complete!" sollte ein erstes kleines erfolgserlebnis beschehren, denn nun ist das image schon auf der sd karte und es geht zum nächten Schritt 
 
 ## Optional: WLAN
-Die frisch bechriebene SD-Karte sollte nun eine Partition Names `boot` haben in dieser liegt eine datei `mainsailos-wpa-supplicant.txt` hier wird 
+Die frisch bechriebene SD-Karte sollte nun eine Partition Names `boot` haben in dieser liegt eine Datei `mainsailos-wpa-supplicant.txt` hier wird 
 ```
 ## WPA/WPA2 secured
 #network={
@@ -53,7 +53,7 @@ network={`
 }
 ```
 
-abgeändert. Dann die datei speichern und die SD-Karte auswerfen.
+geändert. Dann die Datei speichern und die SD-Karte auswerfen.
 
 ## Erster boot des raspberry
 ### Zusammenbau und erster Systemstart
@@ -72,8 +72,8 @@ In dieses Terminal wird nun `ipconfig` eingegeben und mit der Eingabetaste best�
 Die ausgabe sollte in etwa so aussehen:
 ![Windows Terminal ipconfig](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/windows_terminal_ipconfig.png)
 
-Hier ist nun die ausgabe der IP-Adresse interessant wie auch die Subnetzmaske.
-Die IP-Adresse gibt die adresse des eigenen rechners an und in verbindung mit der netzwerkmaske wird das komplette netzwerkdefiniert also wie groß der ip-bereich ist die Netzwerkadresse wie auch den Broadcast.
+Hier ist nun die Ausgabe der IP-Adresse interessant wie auch die Subnetzmaske.
+Die IP-Adresse gibt die adresse des eigenen rechners an und in verbindung mit der netzwerkmaske wird das komplette netzwerkdefiniert also wie groß der IP-Bereich ist die Netzwerkadresse wie auch den Broadcast.
 
 IP-Adresse:
 
