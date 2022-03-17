@@ -105,10 +105,11 @@ Das ergebnis sollte so ähnlich aussehen:
 
 Wenn schon RaspberryPi im Netzwerk schon vorhanden sind, am besten einmal scannen bevor man den Mainsail/klipper RaspberryPi mit strom versorgt und dann nochmal mitgestarteten so erkennt man welcher hinzugekommen ist.
 
-Nun ist die Ip-Adresse wie auch der name (falls vorhanden). in dem Beispiel ist 172.16.79.107 die IP-Adresse und superracer.felge.lan der name des RaspberryPi.
+Nun ist die Ip-Adresse wie auch der Name (falls vorhanden). in dem Beispiel ist `172.16.79.107` die IP-Adresse und `superracer.felge.lan` der Name des RaspberryPi.
 
-Jetzt einen browser offnen und in der Addresszeile `http://172,16.79.107` eingeben und mit der Eingabetaste bestätigen (Alternativ geht auch `http://superracer.felge.lan`)
+Jetzt einen Browser öffnen und in der Addresszeile `http://172.16.79.107` eingeben und mit der Eingabetaste bestätigen (Alternativ geht auch `http://superracer.felge.lan`)
 
+<<<<<<< HEAD
 Jetzt sollte Mainsail mit Fehlermeldung zu sehen sein:
 
 ![Mainsail](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/mainsail_first.png)
@@ -118,6 +119,9 @@ Damit ist dieser abschnitt erfolgreich abgeschlossen.
 ## Firmware bauen und druckerboard flashen
 ### Per ssh eine Terminalverbindung aufbauen
 
+=======
+![Adresse](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/Addresszeile_browser.png)
+>>>>>>> cc0e25da950eba78dbd37a7fb101b02e4835ceba
 
 
 
