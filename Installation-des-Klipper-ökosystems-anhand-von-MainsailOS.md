@@ -5,14 +5,14 @@ Es geht nur um die Installation und das Erstellen der Firmware für das Board wi
 
 ## Vorbereitungen
 ### Hardware
-an Hardware wird benötigt
-* ein Raspberry pi (egal welcher die alten/kleinen haben nur nicht genug power für hd livestream usw) 
-* ein usb kabel für die Verbindung Drucker<>Raspberry
-* eine sd karte (min größe muss noch recherchiert werden)
-* eine Spannungsversorgung für den Raspberry 
-* eine sd karte um das Druckerboard zu flashen (wird hier nicht konkret gebraucht aber um die installation lauffahig abzuschließen
-* ein sd karten lese-schreibgerät für den pc der auch die benötigte sofware herunterlädt
-* ein netzwerkkabel für mindestens raspberry 1-2 und ab raspberry 3 kann auch wlan verwendet werden ansonsten wird auch hier ein lan-Kabel benötigt.
+an Hardware wird benötigt:
+* ein RaspberryPi (egal welcher für nähere Informationen siehe (link hardware ..pi)) 
+* ein USB kabel für die Verbindung Drucker<>Raspberry
+* eine mikroSD-Karte (min größe muss noch recherchiert werden)
+* eine Spannungsversorgung für den Raspberry (bis RaspberryPi2 kann ein 5v Netzteul verwendet werden ab dem 3er MUSS ein 5,1v Netzteil verwendet werden)
+* eine SD-Karte um das Druckerboard zu flashen (wird hier nicht konkret gebraucht aber um die installation lauffahig abzuschließen
+* ein SD-Karten Lese-Schreibgerät für den Rechner der auch die benötigte Sofware herunterlädt
+* ein Netzwerkkabel für RaspberryPI 1-2 und ab raspberry 3 kann alternativ auch wlan verwendet werden. Ansonsten wird auch bei RaspberryPi 3b(+) und 4 auch ein LAN-Kabel benötigt.
 ### Software
 Notwendig:
 
