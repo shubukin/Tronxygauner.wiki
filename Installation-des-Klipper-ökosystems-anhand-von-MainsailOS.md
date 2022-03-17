@@ -117,7 +117,7 @@ Jetzt sollte Mainsail mit Fehlermeldung zu sehen sein:
 
 ![Mainsail](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/mainsail_first.png)
 
-Damit ist dieser abschnitt erfolgreich abgeschlossen.
+Damit ist dieser Abschnitt erfolgreich abgeschlossen.
 
 ## Firmware bauen und druckerboard flashen
 ### Per ssh eine Terminalverbindung aufbauen
@@ -129,8 +129,23 @@ In das Sucheingabefeld neben dem Windows-Button klicken ![Windows Stratbutton](h
 
 Hier nun unter `Host Name (or IP address)` die bekannte IP-Adresse eingeben und auf `Open` klicken.
 
+Jetzt öffnet sich ein Terminal-Fenster und es wird nach einem Benutzernamen gefragt, hier `pi` eingeben und mit der Eingabetaste bestätigen.
 
+![putty username](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/putty_login_username.png)
 
+Nun Wird nach einem Passwort gefragt, welches `raspberry` lautet auch dieses wird mit der Eingabetaste bestätigt.
+
+![putty passwort](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/putty_login_passwort.png)
+
+Jetzt erscheint eine Willkomens Nachricht mit einem Prompt gefolgt:
+
+![putty prompt](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/putty_login_bash.png)
+
+Damit ist dieser Abschnitt erfolgreich abgeschlossen.
+
+### Firmware bauen
+
+im terminal 
 
 
 
