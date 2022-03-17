@@ -97,6 +97,23 @@ Die Ausgabe vom Netzwerkrechner:
 
 ![Netzwerkrechner](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/heise%20Netzwerkrechner.png)
 
+**Dies sind recht wichtige informationen also lohnt sich ein notieren!**
+
+Nun wird zenmap geoffnet und unter `Ziel:` wird `Netzwerkadresse/CIDR-Suffix` eingegeben und unter `profil:` wird `Ping Scan` ausgewählt.
+
+![zenmap Eingabe](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/nmap_eingabe.png)
+
+jetzt den `Scan`Button klicken und schon wird das komplette Netzwerk nach Netzwerkgeräten gescannt. Uns interessiert nur der/die raspberry einträge/ergebnisse
+
+Das ergebnis sollte so ähnlich aussehen:
+
+![nmap Ausgabe](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/nmap_ausgabe_markiert.png)
+
+
+
+
+
+
 #### Linux
 in einem Terminal ifconfig oder ip a eingeben und nach der ip der netzwerkschnitstelle (eth0) schauen
 1. Am Rechner zenmap öffnen 
