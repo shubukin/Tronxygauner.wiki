@@ -109,7 +109,8 @@ Nun ist die Ip-Adresse wie auch der Name (falls vorhanden). in dem Beispiel ist 
 
 Jetzt einen Browser öffnen und in der Addresszeile `http://172.16.79.107` eingeben und mit der Eingabetaste bestätigen (Alternativ geht auch `http://superracer.felge.lan`)
 
-<<<<<<< HEAD
+![Adresse](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/Addresszeile_browser.png)
+
 Jetzt sollte Mainsail mit Fehlermeldung zu sehen sein:
 
 ![Mainsail](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/mainsail_first.png)
@@ -119,9 +120,9 @@ Damit ist dieser abschnitt erfolgreich abgeschlossen.
 ## Firmware bauen und druckerboard flashen
 ### Per ssh eine Terminalverbindung aufbauen
 
-=======
-![Adresse](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/Addresszeile_browser.png)
->>>>>>> cc0e25da950eba78dbd37a7fb101b02e4835ceba
+
+
+
 
 
 
