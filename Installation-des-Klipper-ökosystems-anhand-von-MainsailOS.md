@@ -14,6 +14,8 @@ an Hardware wird benötigt:
 * ein SD-Karten Lese-Schreibgerät für den Rechner der auch die benötigte Sofware herunterlädt
 * ein Netzwerkkabel für RaspberryPI 1-2 und ab raspberry 3 kann alternativ auch wlan verwendet werden. Ansonsten wird auch bei RaspberryPi 3b(+) und 4 auch ein LAN-Kabel benötigt.
 ### Software
+siehe bitte [Softwareempfehlungen](https://github.com/shubukin/Tronxygauner/wiki/Softwareempfehlungen) 
+
 Notwendig:
 
 * browser deiner Wahl
