@@ -121,6 +121,17 @@ Damit ist dieser abschnitt erfolgreich abgeschlossen.
 
 ## Firmware bauen und druckerboard flashen
 ### Per ssh eine Terminalverbindung aufbauen
+#### Windows
+
+In das Sucheingabefeld neben dem Windows-Button klicken ![Windows Stratbutton](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/anleitung%20windowsbutton.png) hier `putty` eintippen und mit Eingabetaste bestätigen.
+
+![putty](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/putty.png)
+
+Hier nun unter `Host Name (or IP address)` die bekannte IP-Adresse eingeben und auf `Open` klicken.
+
+
+
+
 
 
 
