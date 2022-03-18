@@ -12,8 +12,8 @@
 | MKS Robin Nano v3 USB | `out/klipper.bin` in `Robin_nano_v3.bin` umbenennen  | ![Robin Nano v3 USB](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/robin_nano3_usb_firmware.png)   |
 | MKS Monster8 seriell |  |   |
 | MKS Monster8 USB |  |   |
-| bigtreetech skr pico seriell |  | ![skr pico seriell](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/skr_pico_seriell_firmware.png) |
-| bigtreetech skr pico USB |  | ![skr pico USB](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/skr_pico_seriell_firmware.png) |
+| bigtreetech skr pico seriell | `out/klipper.uf2` im boot-Mode auf den RP2040 kopieren | ![skr pico seriell](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/skr_pico_seriell_firmware.png) |
+| bigtreetech skr pico USB | `out/klipper.uf2` im boot-Mode auf den RP2040 kopieren | ![skr pico USB](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/skr_pico_usb_firmware.png) |
 | bigtreetech skr e3 seriell |  | bildchen |
 | bigtreetech skr e3 USB |  | bildchen |
 | bigtreetech skr e3 turbo seriell |  | bildchen |
