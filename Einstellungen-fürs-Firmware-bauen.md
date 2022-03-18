@@ -10,10 +10,10 @@
 | MKS Robin Nano v2 USB | `./scripts/update_mks_robin.py out/klipper.bin out/Robin_nano35.bin` | ![Robin Nano v2 USB](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/robin_nano_usb_firmware.png)   |
 | MKS Robin Nano v3 seriell | `out/klipper.bin` in `Robin_nano_v3.bin` umbenennen  | ![make menuconfig](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/make_menukonfig_klipper.png)   |
 | MKS Robin Nano v3 USB | `out/klipper.bin` in `Robin_nano_v3.bin` umbenennen  | ![Robin Nano v3 USB](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/robin_nano3_usb_firmware.png)   |
-| MKS Monster8 seriell | `out/klipper.bin` in `Robin_nano_v3.bin` umbenennen  | ![Robin Nano v3 USB](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/robin_nano3_usb_firmware.png)   |
-| MKS Monster8 USB | `out/klipper.bin` in `Robin_nano_v3.bin` umbenennen  | ![Robin Nano v3 USB](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/robin_nano3_usb_firmware.png)   |
-| bigtreetech skr pico seriell |  | bildchen |
-| bigtreetech skr pico USB |  | bildchen |
+| MKS Monster8 seriell |  |   |
+| MKS Monster8 USB |  |   |
+| bigtreetech skr pico seriell |  | ![skr pico seriell](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/skr_pico_seriell_firmware.png) |
+| bigtreetech skr pico USB |  | ![skr pico USB](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/skr_pico_seriell_firmware.png) |
 | bigtreetech skr e3 seriell |  | bildchen |
 | bigtreetech skr e3 USB |  | bildchen |
 | bigtreetech skr e3 turbo seriell |  | bildchen |
