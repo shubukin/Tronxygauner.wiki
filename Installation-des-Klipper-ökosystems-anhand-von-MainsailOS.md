@@ -141,11 +141,13 @@ Jetzt erscheint eine Willkomens Nachricht mit einem Prompt gefolgt:
 
 ![putty prompt](https://github.com/shubukin/Tronxygauner/blob/main/wiki%20stuff/images/putty_login_bash.png)
 
+Nun `passwd` eingeben und mit Eingabetaste bestätigen. nun das aktuelle Passwort `raspberry`eingeben nach erneuter Eingabentasten bestätigung wird nun nach dem neuen passwort gefragt einfach eines nach belieben vergeben.
+
 Damit ist dieser Abschnitt erfolgreich abgeschlossen.
 
 ### Firmware bauen
 
-im terminal 
+Im terminal `cd klipper`eingeben (Tipp: mit Tab kann man in der Konsole vervollständigen, `cd k` + `Tab` wird zu `cd klipp` vervollständigt, noch `e` + `Tab` ergibbt `cd klipper`)
 
 
 
