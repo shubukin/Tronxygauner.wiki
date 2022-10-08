@@ -1,5 +1,3 @@
-# Unstable!!!! nicht folgen!
-
 # Installation von Klipper per raspbian und kiauh
 ## Benötigtes material:
 * Raspberry pi
