@@ -13,3 +13,26 @@
 2. balenaEtcher herrunterladen und installieren per [balenaEtcher Download-Seite](https://www.balena.io/etcher/) und installieren. dann die sd karte per kartenleser an den pc stecken und balenaEtcher als Administrator öffnen. Nun das eben heruntergeladene Rasberry Pi OS Image als Quelle wählen, als Ziel die SD-Karte wählen und auf flash klicken. Nach success sollte sich ein Laufwerk `boot` im system finden lassen.
 3. einen Datei-brower öffnen eine neue textdatei anlegen als namen `ssh.` eingeben, eine weiter neue textdatei anlegen mit dem Namen `userconf.txt` in diese nun  `pi:$/4.VdYgDm7RJ0qM1$FwXCeQgDKkqrOU3RIRuDSKpauAbBvP11msq9X58c8Que2l1Dwq3vdJMgiZlQSbEXGaY5esVHGBNbCxKLVNqZW1` einfügen und speichern.
 4. SD-Karte auswerfen 
+
+## 1. Boot und die Netzwerk auf systemd umstellen
+warum?  In zukünftigen Raspbian-Versionen wird "systemd" die Netzwerk-Konfiguration übernehmen. und ich finde es sauberer 
+* Die vorbereitete SD-Karte in den Raspberry stecken. und abwarten es wird das Dateisystem auf die größe der SD angepasst. ssh-key wird berechnet usw. dann startet der raspberry neu. 
+* per SSH auf den raspberry verbinden (wie man den raspberry findet sollte bekannt sein, eigener artikel könnte folgen) `raspberry login: pi` `Password: raspberry` 
+* system per `sudo apt update` und `sudo apt upgrade` updaten
+* per `systemctl status systemd-networkd` überprüfen ob der Dienst "systemd-networkd" vorhanden ist. als Ergebnis sollte `Loaded: loaded` zu sehen sein.
+*  Alle Netzwerdienste abschalten:   
+`sudo update-rc.d networking remove` `sudo systemctl stop dhcpcd` `sudo systemctl disable dhcpcd`
+* systemd-resolved aktivieren und starten (Namensauflösung):   
+`sudo systemctl enable systemd-resolved` 
+ `sudo systemctl start systemd-resolved`
+* Status prüfen `sudo systemctl status systemd-resolved` In der Zeile `Loaded: loaded` sollte hinten `enabled` stehen.
+* sudo `nano /etc/systemd/network/eth0.network` 
+<poem>
+[Match]
+Name=eth0
+
+[Network]
+Address=192.168.1.2/24
+Gateway=192.168.1.1
+DNS=192.168.1.1
+</poem>
