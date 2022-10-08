@@ -28,7 +28,7 @@ warum?  In zukünftigen Raspbian-Versionen wird "systemd" die Netzwerk-Konfigura
 * Status prüfen `sudo systemctl status systemd-resolved` In der Zeile `Loaded: loaded` sollte hinten `enabled` stehen.
 * sudo `nano /etc/systemd/network/eth0.network` 
 
-Statisch:
+**Statisch:**
 
 [Match]
 
@@ -44,7 +44,7 @@ Gateway=192.168.1.1
 DNS=192.168.1.1
 
 
-DHCP:
+**DHCP:**
 
 [Match]
 
