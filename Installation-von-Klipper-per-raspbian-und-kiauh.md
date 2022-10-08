@@ -27,12 +27,33 @@ warum?  In zukünftigen Raspbian-Versionen wird "systemd" die Netzwerk-Konfigura
  `sudo systemctl start systemd-resolved`
 * Status prüfen `sudo systemctl status systemd-resolved` In der Zeile `Loaded: loaded` sollte hinten `enabled` stehen.
 * sudo `nano /etc/systemd/network/eth0.network` 
-<poem>
+
+Statisch:
+
 [Match]
+
 Name=eth0
 
+
 [Network]
+
 Address=192.168.1.2/24
+
 Gateway=192.168.1.1
+
 DNS=192.168.1.1
-</poem>
+
+
+DHCP:
+
+[Match]
+
+Name=eth0
+
+
+[Network]
+
+DHCP=yes
+* systemd-networkd aktivieren, starten: `sudo systemctl enable systemd-networkd`
+`sudo systemctl start systemd-networkd && sudo reboot`
+
