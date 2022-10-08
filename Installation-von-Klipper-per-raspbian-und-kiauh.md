@@ -22,7 +22,7 @@ warum?  In zukünftigen Raspbian-Versionen wird "systemd" die Netzwerk-Konfigura
 `sudo update-rc.d networking remove` `sudo systemctl stop dhcpcd` `sudo systemctl disable dhcpcd`
 * systemd-resolved aktivieren und starten (Namensauflösung):   
 `sudo systemctl enable systemd-resolved` 
- `sudo systemctl start systemd-resolved`
+ `sudo systemctl start systemd-resolved` `sudo systemctl enable systemd-resolved`
 * Status prüfen `sudo systemctl status systemd-resolved` In der Zeile `Loaded: loaded` sollte hinten `enabled` stehen.
 * sudo `nano /etc/systemd/network/eth0.network` 
 
