@@ -20,7 +20,8 @@ warum?  In zukünftigen Raspbian-Versionen wird "systemd" die Netzwerk-Konfigura
 * per `systemctl status systemd-networkd` überprüfen ob der Dienst "systemd-networkd" vorhanden ist. als Ergebnis sollte `Loaded: loaded` zu sehen sein.
 *  Alle Netzwerdienste abschalten:   
 `sudo update-rc.d networking remove` `sudo systemctl stop dhcpcd` `sudo systemctl disable dhcpcd`
-* systemd-resolved aktivieren und starten (Namensauflösung):   
+* systemd-resolved aktivieren und starten (Namensauflösung):
+`sudo ln -sf /run/systemd/resolve/resolv.conf /etc/resolv.conf`   
 `sudo systemctl enable systemd-resolved` 
  `sudo systemctl start systemd-resolved` `sudo systemctl enable systemd-resolved`
 * Status prüfen `sudo systemctl status systemd-resolved` In der Zeile `Loaded: loaded` sollte hinten `enabled` stehen.
