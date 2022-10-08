@@ -49,10 +49,17 @@ DNS=192.168.1.1
 
 Name=eth0
 
-
 [Network]
 
 DHCP=yes
 * systemd-networkd aktivieren, starten: `sudo systemctl enable systemd-networkd`
-`sudo systemctl start systemd-networkd && sudo reboot`
+`sudo reboot`
+## bissel eyecandy ... neofetch installieren 
+* `sudo apt install neofetch`
+* `sudo nano /etc/update-motd.d/01-neofetch` mit folgenden inhalt füllen: `#!/bin/sh
+
+/usr/bin/neofetch --disable title --config none
+`
+
+
 
